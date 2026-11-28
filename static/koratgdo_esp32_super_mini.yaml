@@ -56,13 +56,16 @@ esp32:
     type: arduino
 
 dashboard_import:
-  package_import_url: github://Wiredhome/ESP32-C3-ratgdo/v32disco.yaml@main
+  #package_import_url: github://Wiredhome/ESP32-C3-ratgdo/v32disco.yaml@main
+  package_import_url: github://ratgdo/esphome-ratgdo/v32disco_secplusv1.yaml@main
 
 packages:
   remote_package:
-    url: https://github.com/Wiredhome/ESP32-C3-ratgdo
+    #url: https://github.com/Wiredhome/ESP32-C3-ratgdo
+    url: https://github.com/ratgdo/esphome-ratgdo
     ref: main
-    files: [base.yaml]
+    #files: [base.yaml]
+    files: [base_secplusv1.yaml]
     refresh: 1s
   # remote_package: !include
   #   file: base.yaml
@@ -104,7 +107,7 @@ mdns:
   #- platform: esphome
 
 logger:
-  level: ${log_level}
+  #level: ${log_level}
   logs:
     sensor: NONE
 
